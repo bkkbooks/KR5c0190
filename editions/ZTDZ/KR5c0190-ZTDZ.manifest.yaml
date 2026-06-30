@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0190/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0190/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太清道德顯化儀
+  date: '2015-08-29 00:54:14.112371'
+  source:
+    repository: kanripo
+    path: KR5c0190
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0190_000-ZTDZ.yaml, hash: 'sha256:8ac053cef085b778a4cf1a0e7804d4f85763d6cd5746d47d7c797ec1d7029c21'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0190_000-ZTDZ.markers.yaml, hash: 'sha256:c0e721d545f52b580fb73d9222f84a8edb493a7e2880c3575079b72344fef364'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0190_SJB_000-180265a
+    span:
+    - body
+    - 0
+    - 5580
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:bf95bf08ebf8940b107d7ceb535518071b586b8f61a15ae2f2965bf353edcd82
